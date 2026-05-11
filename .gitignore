@@ -1,0 +1,46 @@
+# 大文件/二进制文件
+*.exe
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.gz
+*.img
+*.img.gz
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.iso
+*.dll
+*.so
+*.dylib
+*.bin
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
+*.asar
+
+# 开发工具 / IDE
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
